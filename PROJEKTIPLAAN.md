@@ -4,6 +4,10 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 
 
 ### Tehnoloogiad ja kodeerimiskeeled
+* XHTML
+* CSS
+* PHP
+* MySQL
 
 
 ### PROJEKTIMEESKOND
