@@ -1,6 +1,3 @@
-# Projekti plaan
-
-
 ### PROJEKTI EESMÄRK
 
 
