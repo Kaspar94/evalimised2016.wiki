@@ -1,3 +1,23 @@
+# Projekti plaan
+
+
+### PROJEKTI EESMÄRK
+
+
+### PROJEKTI TAUST, TEGUTSEMISVALDKONNA KIRJELDUS
+
+
+### PROJEKTI ÜLESANDED
+
+
+### PROJEKTI TEGEVUSKAVA
+
+
+### PROJEKTRÜHM
+
+
+
+
 Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?
 
 Meeskonna ja rolli kirjeldus: 
