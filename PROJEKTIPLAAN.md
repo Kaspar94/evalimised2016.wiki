@@ -3,18 +3,20 @@
 Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kanditatuure, hääletada, vaadata kandidaate ja erakondi, jälgida statistikat reaalajas.
 
 
-### PROJEKTI TAUST, TEGUTSEMISVALDKONNA KIRJELDUS
+### Tehnoloogiad ja kodeerimiskeeled
+
+
+### PROJEKTIMEESKOND
+
+Liikmed: * Kaspar Kliimask
+         * Märt Sessman
+         * Marvin Maran
 
 
 ### PROJEKTI ÜLESANDED
 
 
 ### PROJEKTI TEGEVUSKAVA
-
-
-### PROJEKTRÜHM
-
-
 
 
 Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?
