@@ -8,9 +8,10 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 
 ### PROJEKTIMEESKOND
 
-Liikmed: * Kaspar Kliimask
-         * Märt Sessman
-         * Marvin Maran
+Liikmed: 
+* Kaspar Kliimask
+* Märt Sessman
+* Marvin Maran
 
 
 ### PROJEKTI ÜLESANDED
