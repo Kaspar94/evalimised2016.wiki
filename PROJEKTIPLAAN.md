@@ -1,5 +1,7 @@
 ### PROJEKTI EESMÄRK
 
+Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kanditatuure, hääletada, vaadata kandidaate ja erakondi, jälgida statistikat reaalajas.
+
 
 ### PROJEKTI TAUST, TEGUTSEMISVALDKONNA KIRJELDUS
 
