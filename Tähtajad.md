@@ -13,6 +13,7 @@ _Etapp	/ Tähtaeg_
 **Etapp 2 (3n)	06.03**
 
 1. Rakenduse ülesseadmine testkeskkonda
+2. Projektiplaan
 
 
 ***
