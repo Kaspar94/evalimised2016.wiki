@@ -1,1 +1,1 @@
-m
+![Andmebaasi mudel](http://i.imgur.com/MtbWb3c.png)
