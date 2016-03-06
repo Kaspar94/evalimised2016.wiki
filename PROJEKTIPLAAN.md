@@ -42,7 +42,7 @@ Alates teisest etapist kehtib meie projekt alljärgnevale:
 
 Igal etapil esitame valitud alamhulga alltoodud ülesannete lahendustest või kasutatud võtetest:
 
-* Lihtsad võtted (1p/võte):
+Lihtsad võtted (1p/võte):
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
@@ -54,7 +54,9 @@ Igal etapil esitame valitud alamhulga alltoodud ülesannete lahendustest või ka
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
 * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
 
-* Keskmise keerukusega võtted (3p/võte):
+***
+
+Keskmise keerukusega võtted (3p/võte):
 * Andmete surumine (st. data push)
 * Pangalingi kasutamine
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
@@ -66,7 +68,9 @@ Igal etapil esitame valitud alamhulga alltoodud ülesannete lahendustest või ka
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * Prototüüp (tähtajaline, 1. etapp)
 
-* Keerukamad võtted (6p/võte)
+***
+
+Keerukamad võtted (6p/võte)
 * Autentimine (ID-kaart)
 * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
 * Automaattestid (tähtajaline, 6. etapp)
@@ -74,7 +78,7 @@ Igal etapil esitame valitud alamhulga alltoodud ülesannete lahendustest või ka
 * Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
 * Projektiplaan (tähtajaline, 2. etapp)
 * Funktsionaalsus (kokku 5p)
-Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)
+
 
 
 ### PROJEKTI TEGEVUSKAVA
@@ -83,10 +87,10 @@ Eeldatav tegevuskava etappide kaupa:
 
 * Etapp 1 (14.02) 
 
-
-***
 1. Rakenduse koodirepositooriumi üles seadmine (1p)
 2. Prototüüp (3p)
+
+***
 
 * Etapp 2 (06.03)
 
@@ -96,6 +100,8 @@ Eeldatav tegevuskava etappide kaupa:
 4. Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4,2p)
 5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4,2p)
 
+***
+
 * Etapp 3 (27.03)
 
 1. Andmete salvestamine andmebaasi (1,2p)
@@ -104,29 +110,47 @@ Eeldatav tegevuskava etappide kaupa:
 4. Leheosade hilisem laadimine (1,2p)
 5. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,2p)
 6. XML-põhiste keelte kooskasutus (3,6p)
-	
+
+***	
+
 * Etapp 4 (10.04)
 
 1. AJAX kasutamine (3p)
 2. Andmete surumine (st. data push) (3p)
 3. Veebilehel sisu esitamine kaardil (3p)
 4. Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
-	 
+
+***	 
+
 * Etapp 5 (24.04)
 
 1. Autentimine ID-kaart (4,8p)
 2. Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (0,8p)
 3. Interaktiivne ehk rakendusesisene abiinfo (0,8p)
 4. CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (0,8p)
- 
+
+***
+
 * Etapp 6 (08.05)
 
 1. Päringute arvu ja mahu piiramine (6p)
 2. Automaattestid (6p)
 3. Jõudlustestid (6p)
 
+***
+
 * Etapp 7 (22.05)
 
 1. Mitmekeelne kasutajaliides (1,2p)
+2. Funktsionaalsus (5p)
 
-Projekti plaaniga hindate, mis funktsionaalsus võiks olla mis etapiks tehtud. Oodatav on, et teie ennustused on väga suure veaga - teil puudub ju eelnev kogemus vastavate hinnangute andmisel. Projekti lõpus saate te oma hinnangutele tagasi vaadata ning omad järeldused teha. Planeerimisel on abiks majandusteadustes planeerimisel kasutatava Pareto reegli või selle lihtsustuste järgimine. Tiheda tähtaegade kuid paindliku funktsionaalsusega projektides on otstarbekas järgida väledaid projektihaldusmetoodikaid nagu Scrum
+
+***
+
+Jälgides seda tegevuskava, kogume me 150,8p. Igaüks kogume seega 150,8/3 = 50,3p.
+
+Alates teisest etapist kehtib meie projekt kõigile ülalkirjeldatud nõuetele. Etapi kohta on sealt võimalik koguda 12p ning 6 etappi on hinnatavad, seega kogume kokku 72 punkti.
+
+Tehniliste võtete eest kogume punkte ülalkirjeldatud tegevuskava järgi. Liites kõigi võtete punktid kokku saame 78,8 punkti.
+
+
