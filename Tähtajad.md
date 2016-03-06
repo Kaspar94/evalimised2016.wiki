@@ -14,6 +14,9 @@ _Etapp	/ Tähtaeg_
 
 1. Rakenduse ülesseadmine testkeskkonda
 2. Projektiplaan
+3. Andmebaasi andmete esitamine
+4. Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
 
 ***
