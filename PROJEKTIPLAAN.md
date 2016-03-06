@@ -22,7 +22,7 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 * Märt Sessman
 * Marvin Maran
 
-Kaspar tegeleb rohkem back-end arendusega, sh andmebaas. Marvin tegeleb CSSi ja HTMLi kirjutamisega ehk siis front-end ning samuti HTML ja CSS kehtivuse kontrollimisega ning standarditele vastamisega. Märt tegeleb kõigega, kuid tema põhipädevus on JavaScript.
+Kaspar tegeleb rohkem back-end arendusega, sh andmebaas. Marvin tegeleb CSSi ja HTMLiga ehk siis front-end ning samuti HTML ja CSS kehtivuse kontrollimisega ning standarditele vastamisega. Märt tegeleb kõigega, kuid tema põhipädevus on JavaScript.
 Otsest projektijuhti meil valitud ei ole. Proovime eksperimenteerida ilma juhita, koos otsuseid vastu võttes ja üksteiselt nõu küsides.
 Ülesanded jagunevad vastavalt sellele, millele igaüks rohkem rõhku plaanib panna ehk eelnevalt kirjeldatud kohustused iga tiimiliikme kohta. 
 Tööd teeme kodudes ning suheldes suhtlusvõrgustike kaudu.
@@ -46,37 +46,36 @@ Lihtsad võtted (1p/võte):
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * Leheosade hilisem laadimine
 * Interaktiivne ehk rakendusesisene abiinfo
 * AJAX viited (bookmarks)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
-* Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
+* Rakenduse koodirepositooriumi üles seadmine
 
 ***
 
 Keskmise keerukusega võtted (3p/võte):
 * Andmete surumine (st. data push)
-* Pangalingi kasutamine
-* Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
+* Autentimine (Facebook, Google Account)
 * AJAX kasutamine
 * Veebilehel sisu esitamine kaardil
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
 * Mitmekeelne kasutajaliides
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
-* Prototüüp (tähtajaline, 1. etapp)
+* Prototüüp
 
 ***
 
-Keerukamad võtted (6p/võte)
+Keerukamad võtted (6p/võte):
 * Autentimine (ID-kaart)
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
-* Automaattestid (tähtajaline, 6. etapp)
-* Jõudlustestid (tähtajaline, 6. etapp)
-* Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
-* Projektiplaan (tähtajaline, 2. etapp)
+* Päringute arvu ja mahu piiramine
+* Automaattestid
+* Jõudlustestid
+* Rakenduse seadmine testkeskkonda
+* Projektiplaan
 * Funktsionaalsus (kokku 5p)
 
 
@@ -97,7 +96,7 @@ Eeldatav tegevuskava etappide kaupa:
 1. Rakenduse ülesseadmine testkeskkonda (6p)
 2. Projektiplaan (6p)
 3. Andmebaasi andmete esitamine (1,4p)
-4. Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4,2p)
+4. Autentimine (Facebook, Google Account) (4,2p)
 5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4,2p)
 
 ***
@@ -147,10 +146,9 @@ Eeldatav tegevuskava etappide kaupa:
 
 ***
 
+Alates teisest etapist kehtib meie projekt kõigile punktis "Projekti ülesanded" ülalkirjeldatud nõuetele. Etapi kohta on sealt võimalik koguda 12p ning 6 etappi on hinnatavad, seega kogume kokku 72 punkti.
+
+Tehniliste võtete eest kogume punkte ülalkirjeldatud tegevuskava järgi etappide kaupa. Liites kõigi võtete punktid kokku saame 78,8 punkti.
+
 Jälgides seda tegevuskava, kogume me 150,8p. Igaüks kogume seega 150,8/3 = 50,3p.
-
-Alates teisest etapist kehtib meie projekt kõigile ülalkirjeldatud nõuetele. Etapi kohta on sealt võimalik koguda 12p ning 6 etappi on hinnatavad, seega kogume kokku 72 punkti.
-
-Tehniliste võtete eest kogume punkte ülalkirjeldatud tegevuskava järgi. Liites kõigi võtete punktid kokku saame 78,8 punkti.
-
 
