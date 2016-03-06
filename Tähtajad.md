@@ -1,4 +1,4 @@
-_Plaanitud tähtajad kajastuvad siin_
+_Alljärgnevalt on kirjeldatud, mis võtted jõudsime, mis tähtajaks valmis_
 
 _Etapp	/ Tähtaeg_
 
