@@ -4,10 +4,16 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 
 
 ### Tehnoloogiad ja kodeerimiskeeled
-* XHTML
+* HTML
 * CSS
 * PHP
 * MySQL
+* CodeIgniter
+* Bootstrap
+* Ajax
+* JQuery
+* HybridAuth
+* JavaScript
 
 
 ### PROJEKTIMEESKOND
@@ -16,10 +22,11 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 * Märt Sessman
 * Marvin Maran
 
-Kuidas te näete et teie meeskonnas rollid jagunevad? 
-Kes tegeleb millega meeskonnas? 
-Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? 
-Kes on projekti juht? Või eksperimenteerite ilma juhita? 
+Kaspar tegeleb rohkem back-end arendusega, sh andmebaas. Marvin tegeleb CSSi ja HTMLi kirjutamisega ehk siis front-end ning samuti HTML ja CSS kehtivuse kontrollimisega ning standarditele vastamisega. Märt tegeleb kõigega, kuid tema põhipädevus on JavaScript.
+Otsest projektijuhti meil valitud ei ole. Proovime eksperimenteerida ilma juhita, koos otsuseid vastu võttes ja üksteiselt nõu küsides.
+Ülesanded 
+
+
 Kuidas jaotate ülesandeid? 
 Palju aega keegi saab panustada projekti? 
 Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 
@@ -30,7 +37,14 @@ Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 
 ### PROJEKTI TEGEVUSKAVA
 
-
+Etapp	Tähtaeg	
+Etapp 1 (1n)	14.02	 
+Etapp 2 (3n)	06.03	
+Etapp 3 (3n)	27.03	
+Etapp 4 (2n)	10.04	 
+Etapp 5 (2n)	24.04	 
+Etapp 6 (2n)	08.05	 
+Etapp 7 (2n)	22.05
 
 Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. 
 NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
