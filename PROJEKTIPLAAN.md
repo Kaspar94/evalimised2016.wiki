@@ -23,9 +23,10 @@ Projektiks on e-valimiste keskkond, mille kaudu on võimalik seada üles kandita
 * Marvin Maran
 
 Kaspar tegeleb rohkem back-end arendusega, sh andmebaas. Marvin tegeleb CSSi ja HTMLiga ehk siis front-end ning samuti HTML ja CSS kehtivuse kontrollimisega ning standarditele vastamisega. Märt tegeleb kõigega, kuid tema põhipädevus on JavaScript.
+
 Otsest projektijuhti meil valitud ei ole. Proovime eksperimenteerida ilma juhita, koos otsuseid vastu võttes ja üksteiselt nõu küsides.
-Ülesanded jagunevad vastavalt sellele, millele igaüks rohkem rõhku plaanib panna ehk eelnevalt kirjeldatud kohustused iga tiimiliikme kohta. 
-Tööd teeme kodudes ning suheldes suhtlusvõrgustike kaudu.
+
+Ülesanded jagunevad vastavalt sellele, millele igaüks rohkem rõhku plaanib panna ehk eelnevalt kirjeldatud kohustused iga tiimiliikme kohta. Tööd teeme kodudes ning suheldes suhtlusvõrgustike kaudu.
 
 
 ### PROJEKTI ÜLESANDED
