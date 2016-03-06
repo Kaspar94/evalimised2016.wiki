@@ -42,8 +42,7 @@ Alates teisest etapist kehtib meie projekt alljärgnevale:
 
 Igal etapil esitame valitud alamhulga alltoodud ülesannete lahendustest või kasutatud võtetest:
 
-Tehnilised võtted (norm 76 punkti):
-Lihtsad võtted (1p/võte):
+* Lihtsad võtted (1p/võte):
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
@@ -54,7 +53,8 @@ Lihtsad võtted (1p/võte):
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
 * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
-Keskmise keerukusega võtted (3p/võte):
+
+* Keskmise keerukusega võtted (3p/võte):
 * Andmete surumine (st. data push)
 * Pangalingi kasutamine
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
@@ -65,7 +65,8 @@ Keskmise keerukusega võtted (3p/võte):
 * Mitmekeelne kasutajaliides
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * Prototüüp (tähtajaline, 1. etapp)
-Keerukamad võtted (6p/võte)
+
+* Keerukamad võtted (6p/võte)
 * Autentimine (ID-kaart)
 * Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
 * Automaattestid (tähtajaline, 6. etapp)
@@ -74,12 +75,6 @@ Keerukamad võtted (6p/võte)
 * Projektiplaan (tähtajaline, 2. etapp)
 * Funktsionaalsus (kokku 5p)
 Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)
-Võtete tähtaeg on 4. etapp (va. kus on märgitud teisiti). Võtte eest saadavad punktid arvutatakse valemiga
-
-võtte punktid * (1 + 0,2 * (tähtaja etapp - esitamise etapp)).
-Seega hilinemine kaotab 20% punktidest/etapp ja varem esitamine annab juurde 20% punktidest/etapp.
-
-Näiteks AJAX implementeerimine 4. etapiks annab 3*(1+0,2*(4-4))=3p, 6. etapiks annab ainult 3*(1+0,2*(4-6))=1,8p ja 2. etapiks 3*(1+0,2*(4-2))=4,2p.
 
 
 ### PROJEKTI TEGEVUSKAVA
@@ -88,6 +83,8 @@ Eeldatav tegevuskava etappide kaupa:
 
 * Etapp 1 (14.02) 
 
+
+***
 1. Rakenduse koodirepositooriumi üles seadmine (1p)
 2. Prototüüp (3p)
 
