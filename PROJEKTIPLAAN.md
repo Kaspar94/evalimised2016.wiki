@@ -93,17 +93,43 @@ Eeldatav tegevuskava etappide kaupa:
 
 * Etapp 2 (06.03)
 
-1. Rakenduse ülesseadmine testkeskkonda (1p)
+1. Rakenduse ülesseadmine testkeskkonda (6p)
 2. Projektiplaan (6p)
 3. Andmebaasi andmete esitamine (1,4p)
 4. Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (4,2p)
-5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)	(4,2p)
+5. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4,2p)
 
-* Etapp 3 (27.03)	
-* Etapp 4 (10.04)	 
-* Etapp 5 (24.04)	 
-* Etapp 6 (08.05)	 
+* Etapp 3 (27.03)
+
+1. Andmete salvestamine andmebaasi (1,2p)
+2. Agregeeritud andmete esitamine (1,2p)
+3. AJAX viited (1,2p)
+4. Leheosade hilisem laadimine (1,2p)
+5. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,2p)
+6. XML-põhiste keelte kooskasutus (3,6p)
+	
+* Etapp 4 (10.04)
+
+1. AJAX kasutamine (3p)
+2. Andmete surumine (st. data push) (3p)
+3. Veebilehel sisu esitamine kaardil (3p)
+4. Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+	 
+* Etapp 5 (24.04)
+
+1. Autentimine ID-kaart (4,8p)
+2. Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (0,8p)
+3. Interaktiivne ehk rakendusesisene abiinfo (0,8p)
+4. CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (0,8p)
+ 
+* Etapp 6 (08.05)
+
+1. Päringute arvu ja mahu piiramine (6p)
+2. Automaattestid (6p)
+3. Jõudlustestid (6p)
+
 * Etapp 7 (22.05)
 
+1. Mitmekeelne kasutajaliides (1,2p)
 
 Projekti plaaniga hindate, mis funktsionaalsus võiks olla mis etapiks tehtud. Oodatav on, et teie ennustused on väga suure veaga - teil puudub ju eelnev kogemus vastavate hinnangute andmisel. Projekti lõpus saate te oma hinnangutele tagasi vaadata ning omad järeldused teha. Planeerimisel on abiks majandusteadustes planeerimisel kasutatava Pareto reegli või selle lihtsustuste järgimine. Tiheda tähtaegade kuid paindliku funktsionaalsusega projektides on otstarbekas järgida väledaid projektihaldusmetoodikaid nagu Scrum
