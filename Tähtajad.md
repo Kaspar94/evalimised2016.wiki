@@ -24,6 +24,13 @@ _Etapp	/ Tähtaeg_
 
 **Etapp 3 (3n)	27.03**
 
+1. Andmete salvestamine andmebaasi
+2. Agregeeritud andmete esitamine (application/models/Model_kand.php : getVotes())
+3. Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+4. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+5. CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
+6. AJAX kasutamine (ajax päringud jQueryiga - assets/js/ajaxRequest.js)
+
 
 ***
 
