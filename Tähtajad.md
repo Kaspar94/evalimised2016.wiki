@@ -44,6 +44,7 @@ _Etapp	/ Tähtaeg_
 
 **Etapp 5 (2n)	24.04**
 
+1. Leheosade hilisem laadimine - assets/js/ajaxRequest.js (showKandidaat(), sait/haaleta)
 
 ***
 
