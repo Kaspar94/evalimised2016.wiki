@@ -37,7 +37,7 @@ _Etapp	/ Tähtaeg_
 
 **Etapp 4 (2n)	10.04** 
 
-1.Data push (long polling) - assets/js/ajaxRequest.js
+1. Data push (long polling) - assets/js/ajaxRequest.js
 
 ***
 
