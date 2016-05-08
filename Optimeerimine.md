@@ -19,6 +19,7 @@ Pingdom hinnang pärast esimest optimeerimist:
 * Perf. grade 88/100
 * Load time 1.61s
 * Page size 217.0kB
+
 -----
 Google soovitab CSS koodi HTML faili panna. See pole mõistlik, sest kasutame Bootstrappi ja koodi on palju.
 Lubasime failide kompressiooni .htaccess failis.
@@ -32,6 +33,7 @@ Pingdomi hinnang pärast teist optimeerimist:
 
 -----
 Järgnevalt optimeerisime javascript failide laadimist. Kui varem laadis footeris kõik .js failid, siis nüüd laeb vastavalt leheküljele õiged scriptid.
+
 -----
 Avalehe puhul vähenes lehekülje suurus veelgi.
 
