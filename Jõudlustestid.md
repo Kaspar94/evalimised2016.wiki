@@ -17,7 +17,9 @@ Näitab, et lehekülg veel funktsioneerib, kui minuti jooksul peaks 4000 inimest
 
 http://bit.ly/23zKb0N
 ![Loader.io 2](http://puu.sh/oKLtr/3256c7fe8d.png)
-Siit on näha, et kui samaaegsete kasutajate arv kasvab juba üle 200, siis muutub veebileht märgatavalt aeglasemaks ja mitmed kasutajad saavad ka timeoute.
+Siit on näha, et kui samaaegsete kasutajate arv kasvab juba üle 100, siis muutub veebileht märgatavalt aeglasemaks ja mitmed kasutajad saavad ka timeoute.
+
+Kuna optimeerimine oli juba enne testide tegemist tehtud (vaata Optimeerimine - https://github.com/Kaspar94/evalimised2016/wiki/Optimeerimine), siis jõudlust parandada rohkem ei saa.
 
 
 
