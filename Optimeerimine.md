@@ -11,7 +11,7 @@ Enne optimeerimist Pingdom hinnang:
 
 -----
 Esimene optimeerimine:
-Leverage Browser Caching
+Leverage Browser Caching - laetavate failide hoidmine veebibrauseri vahemälus, et ei peaks alati neid serverist küsima.
 Muutsime .htaccess faili selle juhendi järgi: https://varvy.com/pagespeed/leverage-browser-caching.html
 
 Pingdom hinnang pärast esimest optimeerimist:
