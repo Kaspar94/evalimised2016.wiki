@@ -32,10 +32,5 @@ Pingdomi hinnang pärast teist optimeerimist:
 * Page size 96.6kB
 
 -----
-Järgnevalt optimeerisime javascript failide laadimist. Kui varem laadis footeris kõik .js failid, siis nüüd laeb vastavalt leheküljele õiged scriptid.
 
------
-Avalehe puhul vähenes lehekülje suurus veelgi.
-
-* Perf. grade 98/100
-* Page size 90.3kB
+Kokkuvõtteks vähenes lehekülje suurus enam kui kaks korda ja lehekülje jõudlushinnang suurenes 20 võrra, olles maksimumile väga lähedal.
