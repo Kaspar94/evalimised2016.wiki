@@ -51,6 +51,9 @@ _Etapp	/ Tähtaeg_
 
 **Etapp 6 (2n)	08.05**
 
+1. Optimeerimine
+2. Jõudlustestid
+3. Funktsionaalsus
 
 ***
 
