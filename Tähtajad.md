@@ -59,4 +59,5 @@ _Etapp	/ Tähtaeg_
 
 **Etapp 7 (2n)	22.05**
 
-
+1. Mitmekeelne kasutajaliides
+2. Automaattestid (http://valimised16.cs.ut.ee/automaattestid/testidSuite.html)
